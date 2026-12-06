@@ -174,29 +174,39 @@ body {
   position: relative;
   isolation: isolate;
 }
-.splash .splash-banner {
+.splash .splash-logo {
+  position: relative;
+  z-index: 3;
   height: auto;
+}
+.splash .splash-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  z-index: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
 }
 .splash .splash-bg {
   display: block;
   width: 100%;
   height: auto;
-  z-index: -10;
+  min-height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  z-index: 1;
   position: absolute;
   top: 0;
   left: 0;
+  opacity: 0;
+  transition: opacity .25s ease;
 }
-.splash .splash-poster {
-  display: none;
-  width: 100%;
-  height: auto;
-  z-index: -9;
-  position: absolute;
-  top: 0;
-  left: 0;
-}
-.splash .splash-poster.is-active {
-  display: block;
+.splash .splash-bg.is-playing {
+  opacity: 1;
 }
 .splash .overlay {
   position: absolute;
@@ -206,9 +216,12 @@ body {
   left: 0;
   background: rgb(39, 40, 34);
   background: radial-gradient(circle, rgba(39, 40, 34, 0.62507) 0%, rgba(39, 40, 34, 0.305742) 50%);
-  z-index: -5;
+  z-index: 2;
+  pointer-events: none;
 }
 .splash .splash-text {
+  position: relative;
+  z-index: 3;
   margin: auto;
   width: 50%;
   font-size: 1.17em;
@@ -439,7 +452,7 @@ body {
   .site-header .header-nav a.header-link:hover::before, .site-header .header-nav a.header-link:hover::after, .site-header .header-nav a.header-link:hover > span::before, .site-header .header-nav a.header-link:hover > span::after {
     transform: translate(0, 0);
   }
-  .splash .splash-banner {
+  .splash .splash-logo {
     width: 30%;
     margin: 10% auto 5%;
   }
@@ -467,7 +480,7 @@ body {
     transition: all .3s ease;
     line-height: 24px;
   }
-  .splash .splash-banner {
+  .splash .splash-logo {
     width: 30%;
     margin: 10% auto 5%;
   }
@@ -532,7 +545,7 @@ body {
     height: auto;
     width: 100%;
   }
-  .splash .splash-banner {
+  .splash .splash-logo {
     width: 55%;
     margin: 10% auto 50px;
     max-height: 80%;

@@ -218,31 +218,41 @@ body {
 	position: relative;
 	isolation: isolate;
 
-	.splash-banner {
+	.splash-logo {
+		position: relative;
+		z-index: 3;
 		height: auto;
+	}
+
+	.splash-poster {
+		display: block;
+		width: 100%;
+		height: auto;
+		min-height: 100%;
+		object-fit: cover;
+		object-position: center top;
+		z-index: 0;
+		position: absolute;
+		top: 0;
+		left: 0;
 	}
 
 	.splash-bg {
 		display: block;
 		width: 100%;
 		height: auto;
-		z-index: -10;
+		min-height: 100%;
+		object-fit: cover;
+		object-position: center top;
+		z-index: 1;
 		position: absolute;
 		top: 0;
 		left: 0;
-	}
+		opacity: 0;
+		transition: opacity .25s ease;
 
-	.splash-poster {
-		display: none;
-		width: 100%;
-		height: auto;
-		z-index: -9;
-		position: absolute;
-		top: 0;
-		left: 0;
-
-		&.is-active {
-			display: block;
+		&.is-playing {
+			opacity: 1;
 		}
 	}
 
@@ -254,10 +264,13 @@ body {
 		left: 0;
 		background: rgb(39, 40, 34);
 		background: radial-gradient(circle, rgba(39, 40, 34, 0.62507) 0%, rgba(39, 40, 34, 0.305742) 50%);
-		z-index: -5;
+		z-index: 2;
+		pointer-events: none;
 	}
 
 	.splash-text {
+		position: relative;
+		z-index: 3;
 		margin: auto;
 		width: 50%;
 		font-size: 1.17em;
@@ -527,7 +540,7 @@ body {
 
 	.splash {
 
-		.splash-banner {
+		.splash-logo {
 			width: 30%;
 			margin: 10% auto 5%;
 		}
@@ -567,7 +580,7 @@ body {
 
 	.splash {
 
-		.splash-banner {
+		.splash-logo {
 			width: 30%;
 			margin: 10% auto 5%;
 		}
@@ -644,7 +657,7 @@ body {
 		height: auto;
 		width: 100%;
 
-		.splash-banner {
+		.splash-logo {
 			width: 55%;
 			margin: 10% auto 50px;
 			max-height: 80%;
