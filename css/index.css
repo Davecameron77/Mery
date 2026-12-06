@@ -145,19 +145,17 @@ body {
 .splash {
   text-align: center;
   overflow: hidden;
-  position: relative;
-  z-index: 0;
-  isolation: isolate; }
+  position: relative; }
   .splash .splash-bg {
     display: block;
     width: 100%;
-    z-index: 0;
+    z-index: -10;
     position: absolute;
     top: 0; }
   .splash .splash-poster {
     display: none;
     width: 100%;
-    z-index: 0;
+    z-index: -9;
     position: absolute;
     top: 0; }
     .splash .splash-poster.is-active {
@@ -173,11 +171,7 @@ body {
     background: -webkit-radial-gradient(circle, rgba(39, 40, 34, 0.62507) 0%, rgba(39, 40, 34, 0.305742) 50%);
     background: radial-gradient(circle, rgba(39, 40, 34, 0.62507) 0%, rgba(39, 40, 34, 0.305742) 50%);
     filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#272822",endColorstr="#272822",GradientType=1);
-    z-index: 1; }
-  .splash .splash-banner,
-  .splash .splash-text {
-    position: relative;
-    z-index: 2; }
+    z-index: -5; }
   .splash .splash-text {
     margin: auto;
     width: 50%; }
@@ -397,7 +391,7 @@ body {
       margin: 10px; }
     .site-header .header-nav {
       position: fixed;
-      background: url("../img/mobile-bg-rock.jpg");
+      background: url("/img/mobile-bg-rock.jpg");
       background-size: cover;
       top: 0;
       right: 0;
