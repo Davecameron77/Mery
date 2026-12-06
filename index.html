@@ -1,62 +1,67 @@
 <!doctype html>
-<html class="no-js" lang="es">
+<html lang="es">
 
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-  <title>Mery Bascuñán Terapeuta</title>
-
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link href="https://fonts.googleapis.com/css?family=Cinzel|Source+Sans+Pro:200,400&display=swap" rel="stylesheet"> 
-  <link rel="stylesheet" href="/css/normalize.min.css">
-  <link rel="stylesheet" href="/css/main.css">
-  <link rel="stylesheet" href="/css/index.css">
-  <script src="https://kit.fontawesome.com/4791e86aa6.js" crossorigin="anonymous"></script>
-    <!--[if lt IE 9]>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
-      <script>window.html5 || document.write('<script src="js/vendor/html5shiv.js"><\/script>')</script>
-    <![endif]-->
-    <meta name="description" content="Terapias alternativas Mery Bascuñán Antofagasta Chile">
-  </head>
+  <title>Mery Bascuñán Terapeuta</title>
+  <meta name="description" content="Terapias alternativas Mery Bascuñán Antofagasta Chile">
+  <meta name="color-scheme" content="light">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mery Bascuñán Terapeuta">
+  <meta property="og:title" content="Mery Bascuñán Terapeuta">
+  <meta property="og:description" content="Terapias alternativas Mery Bascuñán Antofagasta Chile">
+  <link rel="icon" href="img/logo_color.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel&family=Source+Sans+Pro:wght@200;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/normalize.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/index.css">
+  <script src="https://kit.fontawesome.com/4791e86aa6.js" crossorigin="anonymous" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
 
-  <body>
-    <header class="site-header">
-      <h1 class="header-image">
-        <a class="header-link" title="Home" href="/">
-          <img src="img/logo_color.svg" alt="Mery Bascuñán Terapeuta">
-        </a>
-      </h1>
+<body>
+  <header class="site-header">
+    <h1 class="header-image">
+      <a class="header-link" title="Home" href="./">
+        <img src="img/logo_color.svg" alt="Mery Bascuñán Terapeuta" width="128" height="128">
+      </a>
+    </h1>
 
-      <nav class="header-nav">
-        <ul>
-          <li>
-            <a class="header-link" title="Home" href="/">
-              <span>HOME</span>
-            </a>
-          </li>
-          <li>
-            <a class="header-link" title="Terapeuta" href="/pages/terapeuta.html">
-              <span>TERAPEUTA</span>
-            </a>
-          </li>
-          <li>
-            <a class="header-link" title="Contacto" href="/pages/contacto.html">
-              <span>CONTACTO</span>
-            </a>
-          </li>
-        </ul>
-      </nav>
+    <nav class="header-nav" id="site-nav" aria-label="Navegación principal">
+      <ul>
+        <li>
+          <a class="header-link" title="Home" href="./" aria-current="page">
+            <span>HOME</span>
+          </a>
+        </li>
+        <li>
+          <a class="header-link" title="Terapeuta" href="pages/terapeuta.html">
+            <span>TERAPEUTA</span>
+          </a>
+        </li>
+        <li>
+          <a class="header-link" title="Contacto" href="pages/contacto.html">
+            <span>CONTACTO</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
 
-      <div class="nav-hamburger">
-        <span class="line"></span>
-        <span class="line"></span>
-        <span class="line"></span>
-      </div>
-    </header>
+    <button type="button" class="nav-hamburger" aria-label="Menú de navegación" aria-expanded="false" aria-controls="site-nav">
+      <span class="line" aria-hidden="true"></span>
+      <span class="line" aria-hidden="true"></span>
+      <span class="line" aria-hidden="true"></span>
+    </button>
+  </header>
 
+  <main>
     <div class="splash">
-      <img class="splash-banner" src="img/logo.svg" alt="Mery Bascuñán Terapeuta">
-      <h3 class="splash-text">
+      <img class="splash-banner" src="img/logo.svg" alt="Mery Bascuñán Terapeuta" width="348" height="217">
+      <h2 class="splash-text">
         <span>.Terapia Emocional Evolutiva</span>
         <span>.Terapia Para Niños</span>
         <span>.Flores de Bach</span>
@@ -64,8 +69,8 @@
         <span>.Radiestesia</span>
         <span>.Reiki</span>
       </h2>
-      <video class="splash-bg" preload="auto" muted="true" autoplay="true" loop="true" poster="/img/video_poster.jpg" type="video/mp4"></video>
-      <img src="img/video_poster.jpg" alt="Ocean Background" class="splash-poster">
+      <video class="splash-bg" preload="metadata" muted autoplay loop playsinline poster="img/video_poster.jpg" data-src="img/video_bg.mp4" aria-hidden="true"></video>
+      <img src="img/video_poster.jpg" alt="" class="splash-poster" width="3840" height="2160">
       <div class="overlay"></div>
     </div>
 
@@ -75,7 +80,7 @@
 
       <div class="column-left">
         <section class="site-section">
-          <img src="img/rocks_bg.jpg" class="bg-img-small" alt="Imagen decorativa">
+          <img src="img/rocks_bg.jpg" class="bg-img-small" alt="" width="300" height="300" loading="lazy" decoding="async">
           <div class="section-header">
             <div class="header-container">
               <h3 class="header-text-small">TEE</h3>
@@ -87,7 +92,7 @@
           </div>
         </section>
         <section class="site-section">
-          <img src="img/ninos3.jpg" class="bg-img-small" alt="Imagen decorativa">
+          <img src="img/ninos3.jpg" class="bg-img-small" alt="" width="300" height="300" loading="lazy" decoding="async">
           <div class="section-header">
             <div class="header-container">
               <h3 class="header-text-small">Terapia para Niños </h3>
@@ -98,7 +103,7 @@
           </div>
         </section>
         <section class="site-section">
-          <img src="img/wheat-bg.jpg" class="bg-img-small" alt="Imagen decorativa">
+          <img src="img/wheat-bg.jpg" class="bg-img-small" alt="" width="300" height="300" loading="lazy" decoding="async">
           <div class="section-header">
             <div class="header-container">
               <h3 class="header-text-small">Terapia Regresiva</h3>
@@ -110,7 +115,7 @@
           </div>
         </section>
         <section class="site-section">
-          <img src="img/lights-bg.jpg" class="bg-img-small" alt="Imagen decorativa">
+          <img src="img/lights-bg.jpg" class="bg-img-small" alt="" width="300" height="300" loading="lazy" decoding="async">
           <div class="section-header">
             <div class="header-container">
               <h3 class="header-text-small">Radiestesia</h3>
@@ -124,7 +129,7 @@
 
       <div class="column-right">
         <section class="site-section">
-          <img src="img/dropper-bg.jpg" class="bg-img-small" alt="Imagen decorativa">
+          <img src="img/dropper-bg.jpg" class="bg-img-small" alt="" width="300" height="300" loading="lazy" decoding="async">
           <div class="section-header">
             <div class="header-container">
               <h3 class="header-text-small">Flores de Bach</h3>
@@ -137,7 +142,7 @@
           </div>
         </section>
         <section class="site-section">
-          <img src="img/hands-bg.jpg" class="bg-img-small" alt="Imagen decorativa">
+          <img src="img/hands-bg.jpg" class="bg-img-small" alt="" width="300" height="300" loading="lazy" decoding="async">
           <div class="section-header">
             <div class="header-container">
               <h3 class="header-text-small">Reiki</h3>
@@ -154,11 +159,11 @@
             <p class="site-text margin-small">.Espiritual: armonía, paz, equilibrio, etc.</p>
           </div>
         </section>
-        <section class="site-section">
+        <div class="site-section">
           <div class="section-body img">
-            <img class="body-logo" src="img/logo-complete.svg" alt="">
+            <img class="body-logo" src="img/logo-complete.svg" alt="" width="296" height="178" loading="lazy" decoding="async">
           </div>
-        </section>
+        </div>
       </div>
     </div>
 
@@ -167,33 +172,28 @@
       <p class="site-text">Son indicadas por profesionales médicos con la finalidad de complementar a un tratamiento convencional.</p>
       <p class="site-text">Si usted ha comenzado alguna de estas terapias paralelas a su tratamiento regular o tiene intenciones de hacerlo, es recomendable mecionarlo a su médico y/o especialista tratante.</p>
     </div>
+  </main>
 
-    <div class="splash-spacer"></div>
-    <footer class="site-footer">
-      <ul class="footer-links">
-        <li>
-          <a title="Número de teléfono" href="tel:+56978769055">
-            <i class="fas fa-phone"></i>
-          </a>
-        </li>
-        <li>
-          <a title="Correo electrónico" href="mailto:luzyalma@gmail.com">
-            <i class="far fa-envelope"></i>
-          </a>
-        </li>
-        <li>
-          <a title="Facebook" href="https://www.facebook.com/magiayluzantofagasta/" class="footer-icon">
-            <i class="fab fa-facebook-f"></i>
-          </a>
-        </li>
-      </ul>
-    </footer>
+  <div class="splash-spacer" aria-hidden="true"></div>
+  <footer class="site-footer">
+    <ul class="footer-links">
+      <li>
+        <a title="Número de teléfono" aria-label="Número de teléfono" href="tel:+56978769055">
+          <i class="fas fa-phone" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li>
+        <a title="Correo electrónico" aria-label="Correo electrónico" href="mailto:luzyalma@gmail.com">
+          <i class="far fa-envelope" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li>
+        <a title="Facebook" aria-label="Facebook" href="https://www.facebook.com/magiayluzantofagasta/" class="footer-icon" rel="noopener noreferrer">
+          <i class="fab fa-facebook-f" aria-hidden="true"></i>
+        </a>
+      </li>
+    </ul>
+  </footer>
+</body>
 
-    <script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
-    <script>
-      window.jQuery || document.write('<script src="/js/vendor/jquery-1.11.2.min.js"><\/script>')
-    </script>
-    <script src="/js/main.js"></script>
-  </body>
-
-  </html>
+</html>

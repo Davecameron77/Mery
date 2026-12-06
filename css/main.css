@@ -1,14 +1,9 @@
-/*! HTML5 Boilerplate v5.0 | MIT License | http://h5bp.com/ */
+/*! HTML5 Boilerplate | MIT License | https://html5boilerplate.com/ */
 
 html {
     color: #222;
     font-size: 1em;
     line-height: 1.4;
-}
-
-::-moz-selection {
-    background: #b3d4fc;
-    text-shadow: none;
 }
 
 ::selection {
@@ -44,47 +39,6 @@ textarea {
     resize: vertical;
 }
 
-.browserupgrade {
-    margin: 0.2em 0;
-    background: #ccc;
-    color: #000;
-    padding: 0.2em 0;
-}
-
-
-/* ==========================================================================
-   Author's custom styles
-   ========================================================================== */
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* ==========================================================================
-   Media Queries
-   ========================================================================== */
-
-@media only screen and (min-width: 35em) {
-
-}
-
-@media print,
-       (-o-min-device-pixel-ratio: 5/4),
-       (-webkit-min-device-pixel-ratio: 1.25),
-       (min-resolution: 120dpi) {
-
-}
-
 /* ==========================================================================
    Helper classes
    ========================================================================== */
@@ -96,22 +50,24 @@ textarea {
 
 .visuallyhidden {
     border: 0;
-    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
     height: 1px;
     margin: -1px;
     overflow: hidden;
     padding: 0;
     position: absolute;
+    white-space: nowrap;
     width: 1px;
 }
 
 .visuallyhidden.focusable:active,
 .visuallyhidden.focusable:focus {
-    clip: auto;
+    clip-path: none;
     height: auto;
     margin: 0;
     overflow: visible;
     position: static;
+    white-space: normal;
     width: auto;
 }
 
@@ -119,18 +75,14 @@ textarea {
     visibility: hidden;
 }
 
-.clearfix:before,
-.clearfix:after {
+.clearfix::before,
+.clearfix::after {
     content: " ";
     display: table;
 }
 
-.clearfix:after {
+.clearfix::after {
     clear: both;
-}
-
-.clearfix {
-    *zoom: 1;
 }
 
 /* ==========================================================================
@@ -139,8 +91,8 @@ textarea {
 
 @media print {
     *,
-    *:before,
-    *:after {
+    *::before,
+    *::after {
         background: transparent !important;
         color: #000 !important;
         box-shadow: none !important;
@@ -152,16 +104,16 @@ textarea {
         text-decoration: underline;
     }
 
-    a[href]:after {
+    a[href]::after {
         content: " (" attr(href) ")";
     }
 
-    abbr[title]:after {
+    abbr[title]::after {
         content: " (" attr(title) ")";
     }
 
-    a[href^="#"]:after,
-    a[href^="javascript:"]:after {
+    a[href^="#"]::after,
+    a[href^="javascript:"]::after {
         content: "";
     }
 
@@ -169,6 +121,7 @@ textarea {
     blockquote {
         border: 1px solid #999;
         page-break-inside: avoid;
+        break-inside: avoid;
     }
 
     thead {
@@ -178,6 +131,7 @@ textarea {
     tr,
     img {
         page-break-inside: avoid;
+        break-inside: avoid;
     }
 
     img {
@@ -194,5 +148,6 @@ textarea {
     h2,
     h3 {
         page-break-after: avoid;
+        break-after: avoid;
     }
 }
